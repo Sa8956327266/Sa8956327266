@@ -8,6 +8,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=Sa8956327266&label=Profile%20views&color=C9A227&style=for-the-badge&labelColor=0B1F3A" alt="views"/>
 <a href="https://wa.me/966535821565"><img src="https://img.shields.io/badge/WhatsApp-Hire%20me-0B1F3A?style=for-the-badge&logo=whatsapp&logoColor=C9A227" alt="whatsapp"/></a>
+<a href="https://www.linkedin.com/in/tech-x-rush-3b2ba6452/"><img src="https://img.shields.io/badge/LinkedIn-TechXrush-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=C9A227" alt="linkedin"/></a>
 <img src="https://img.shields.io/badge/Open%20to-Freelance-C9A227?style=for-the-badge&labelColor=0B1F3A" alt="freelance"/>
 
 </div>
@@ -106,27 +107,50 @@ const salman = {
 
 </div>
 
-## 🚀 What I build
+## 🚀 Services
 
 <div align="center">
 
-| 🍽️ Restaurant sites and QR menus | 🌐 Web applications |
-|:---:|:---:|
-| **🤖 AI chatbots** | **📊 ERP and accounting** |
-| **🎓 School management** | **🚖 Taxi booking apps** |
+| 🌐 Web | 💻 Software | 🎨 Design and Creative |
+|:---|:---|:---|
+| Website Development | Custom Software Development | UI/UX Design |
+| E-commerce Development | ERP Development | Graphic Design |
+| WordPress Development | Mobile App Development (iOS + Android) | Logo Design |
+| Website Maintenance | Business Automation | Branding |
+
+| 📈 Marketing | | |
+|:---|:---|:---|
+| SEO | Google Ads | Facebook Ads |
+| Instagram Promotion | Social Media Marketing | Social Media Management |
+| Email Marketing | Content Writing | Public Relations and Reputation Management |
+
+[![All services](https://img.shields.io/badge/See%20all%20services-hrms.zacktaxi.tech%2Fservices-C9A227?style=for-the-badge&labelColor=0B1F3A)](https://hrms.zacktaxi.tech/services)
 
 </div>
 
-## ⭐ Featured projects
+## 📦 Ready-made software
 
-| Project | What it is |
+| Product | What it does |
 |---|---|
-| 🚖 **Taxi booking platform** | Bookings, driver panel with live location, admin panel, invoices, notifications, Arabic and English |
-| 🏢 **TechXrush HRMS and business suite** | Customers, invoices, leads, orders, admin dashboard with multiple skins |
-| 📱 **QR menu platform** | Digital menus for restaurants, managed from an admin panel |
-| 🎨 **Forma Studio** | Design platform with templates, drag-and-drop editor, PNG and PDF export |
-| 🛍️ **SIP THEORY shop** | Premium online shop with full admin and SAR/INR pricing |
-| 🎬 **Portfolio** | Animated, cinematic personal site |
+| 🚖 **Taxi Booking App** | Riders book, drivers go online and accept, you see every trip |
+| 🏥 **Clinic Manager** | Appointments, patient records and billing for clinics |
+| 🎓 **School Management** | Students, attendance, fees and parent messages |
+| 🎓 **University ERP** | Admissions, students, modules and staff for universities and colleges |
+| 🧾 **Quotation & Invoice Pro** | Quotations, invoices and payment tracking |
+| 📊 **Accounting ERP (Mizan)** | Sales, purchases, cash, stock and reports |
+| 👷 **Manpower HRMS ERP** | Workers, payroll, iqama and passport expiry |
+| 💼 **GulfHire** | Gulf job and manpower portal for seekers and recruiters |
+| 🛒 **Quick-commerce App** | 10-minute grocery delivery with live order tracking |
+| ⚡ **Electrical B2B Marketplace** | Buyers collect a quote list, suppliers respond with prices |
+| 💬 **Salmanian Chat** | WeChat-style private and group chats |
+| 📸 **Photo Sharing App** | Instagram-style feed, profiles and follows |
+| ✍️ **Micro-blogging App** | X-style short posts and live timeline |
+
+<div align="center">
+
+[![Software](https://img.shields.io/badge/Browse%20software-hrms.zacktaxi.tech%2Fsoftware-C9A227?style=for-the-badge&labelColor=0B1F3A)](https://hrms.zacktaxi.tech/software)
+
+</div>
 
 > Some projects are client work, so source code is private. Happy to show a live demo.
 
@@ -150,6 +174,8 @@ Have an idea or a process you want to turn into a digital system? Message me on 
 <div align="center">
 
 <a href="https://wa.me/966535821565"><img src="https://img.shields.io/badge/WhatsApp-%2B966%2053%20582%201565-C9A227?style=for-the-badge&logo=whatsapp&logoColor=0B1F3A&labelColor=0B1F3A" alt="whatsapp"/></a>
+
+<a href="https://www.linkedin.com/in/tech-x-rush-3b2ba6452/"><img src="https://img.shields.io/badge/LinkedIn-TechXrush-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=C9A227" alt="linkedin"/></a>
 
 <i>Developed by Salman Ansari</i>
 
